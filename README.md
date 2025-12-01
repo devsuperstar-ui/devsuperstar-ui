@@ -61,17 +61,35 @@ I'm a dedicated web developer with extensive experience building scalable, high-
 - **DevOps & Cloud**: Docker, Kubernetes, AWS, Azure, CI/CD, GitHub Actions, Jenkins
 - **Tools & Practices**: Git, RESTful APIs, GraphQL, Microservices, Agile/Scrum, TDD, Clean Architecture
 
-## 📊 GitHub Stats
+## 📊 Professional Highlights
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=devsuperstar-ui&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devsuperstar-ui&layout=compact&langs_count=8&theme=github_dark"/>
+
+### 🎯 Expertise Areas
+![Full Stack](https://img.shields.io/badge/Full%20Stack-Developer-6c5ce7?style=for-the-badge)
+![Web Development](https://img.shields.io/badge/Web%20Development-Expert-00b894?style=for-the-badge)
+![Enterprise Solutions](https://img.shields.io/badge/Enterprise%20Solutions-Specialist-0984e3?style=for-the-badge)
+
+### 💪 Core Strengths
+- **Multi-Stack Expertise**: Proficient across multiple technology ecosystems
+- **Scalable Architecture**: Building enterprise-grade applications
+- **Modern Frameworks**: React, Angular, .NET, Spring, Python, Go, Node.js
+- **Cloud & DevOps**: Docker, Kubernetes, AWS, Azure
+- **Database Mastery**: SQL & NoSQL database design and optimization
+
+### 📈 Development Focus
+- High-performance, scalable web applications
+- Clean architecture and best practices
+- Microservices and distributed systems
+- API design and integration
+- Continuous integration and deployment
+
 </div>
 
 ## 🔥 Streak Stats
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.demolab.com/?user=devsuperstar-ui&theme=github-dark" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=devsuperstar-ui&theme=dark&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ## 📈 Contribution Graph
@@ -86,17 +104,6 @@ I'm a dedicated web developer with extensive experience building scalable, high-
 - Exploring new technologies and best practices
 - Contributing to open-source projects
 - Continuous learning and professional development
-
-## 📫 Connect With Me
-
-<div align="center">
-  <a href="https://github.com/devsuperstar-ui" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/devsuperstar-ui" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</div>
 
 ---
 
